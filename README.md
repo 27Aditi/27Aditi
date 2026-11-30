@@ -64,8 +64,8 @@ I'm a CS undergrad at Medi-Caps University, Indore. I like building things that 
 
 <div align="center">
 
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=light&font=Karma&ext=heatmap" alt="LeetCode Stats"/>
+<a href="https://leetcode.com/u/aditi277">
+  <img src="https://leetcard.jacoblin.cool/aditi277?theme=light&font=Karma&ext=heatmap" alt="LeetCode Stats"/>
 </a>
 
 </div>
