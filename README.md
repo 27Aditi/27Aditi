@@ -1,66 +1,85 @@
 <div align="center">
 
-# Hi, I'm Aditi 👋
+# Aditi Bhatnagar
 
-### Python Developer · Backend · AI/ML & Generative AI
+**Backend Engineering · Applied AI/ML · Generative AI**
+
+B.Tech CSE '27 @ Medi-Caps University, Indore · Targeting Software Engineering, Backend & AI/ML roles
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aditi2701"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/aditi277"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="mailto:aditi.bhatnagar7201@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
 </div>
 
 ---
 
-## 👩‍💻 About
+## Focus
 
-I'm a CS undergrad at Medi-Caps University, Indore. I like building things that sit between solid backend engineering and applied AI: APIs that are fast and well tested, and AI systems that retrieve, reason, and cite their sources.
+I build Python backend services and applied AI systems—focusing on clean API design, data structures under the hood, and retrieval/ML pipelines that are testable and measurable.
 
-- 🔧 Building REST APIs with **FastAPI**, **SQLAlchemy** and **PostgreSQL**
-- 🤖 Exploring **agentic RAG** with **LangGraph** and hybrid retrieval
-- 🛡️ Applying **ensemble ML** to network intrusion detection
-- 🌱 Always working on DSA, system design and clean, tested code
-
----
-
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+- **Backend Systems:** FastAPI, SQLAlchemy, PostgreSQL/SQLite, JWT auth, caching, rate limiting, and Pytest.
+- **Generative AI:** LangGraph Self-RAG workflows, Qdrant + BM25 hybrid retrieval (RRF), and LLM evaluation/review tools.
+- **ML & Security:** Ensemble classification, anomaly detection, flow-level PCAP inspection, and NLP/time-series modeling.
+- **DSA & Fundamentals:** 580+ problems solved on LeetCode (C++ & Python), strong grounding in OS, DBMS, OOP, and Computer Networks.
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-| Project | What it does | Tech |
+### Backend & Systems
+
+| Project | Engineering Highlights | Stack |
 |---|---|---|
-| 🧠 [**CodeMind AI**](https://github.com/YOUR_USERNAME/CodeMind-AI) | Chat with any public GitHub repo in natural language. Self-RAG workflow with relevance grading and query rewriting, hybrid Qdrant + BM25 retrieval fused with RRF, and cited answers. | `LangGraph` `Qdrant` `BM25` `Groq` `Llama 3.3 70B` |
-| 🔗 [**ShortLink**](https://github.com/YOUR_USERNAME/ShortLink) | URL shortener API with Base62 encoding, a custom O(1) LRU cache, a token-bucket rate limiter, and click analytics, covered by automated tests. | `FastAPI` `SQLAlchemy` `PostgreSQL` `Pytest` |
-| 🛡️ [**NetGuard AI**](https://github.com/YOUR_USERNAME/NetGuard-AI) | Network threat detection from PCAP files. Ensemble of RF, XGBoost and LightGBM with Isolation Forest and Bayesian fusion, trained on 2.5M+ flows, with a Streamlit dashboard. | `Scikit-learn` `NFStream` `Scapy` `Streamlit` |
+| [**shortlink**](https://github.com/27Aditi/shortlink) | URL shortener REST service with Base62 encoding, a hand-rolled `O(1)` LRU cache (doubly linked list + hashmap), IP token-bucket rate limiter, click analytics, and Pytest coverage. | `FastAPI` `SQLAlchemy` `PostgreSQL` `Pytest` |
+| [**Taskflow**](https://github.com/27Aditi/Taskflow) | Multi-user task board API featuring JWT authentication, board invitations with owner/member role permissions, and full task CRUD. | `FastAPI` `JWT` `Python` |
+| [**ServerWatch**](https://github.com/27Aditi/ServerWatch) | Linux server health monitoring and automated maintenance platform with system telemetry, threshold alerting, incident tracking, Bash automation scripts, and automated tests. | `Python` `Bash` `Streamlit` `Pytest` |
+
+### Generative AI & NLP
+
+| Project | Engineering Highlights | Stack |
+|---|---|---|
+| [**CodeMind-AI**](https://github.com/27Aditi/CodeMind-AI) | Self-RAG agent for querying public GitHub repositories in plain English—uses a LangGraph relevance-grading and query-rewriting loop over hybrid Qdrant + BM25 (RRF) retrieval. | `LangGraph` `Qdrant` `BM25` `Groq` `Llama 3.3 70B` |
+| [**ai-code-reviewer**](https://github.com/27Aditi/ai-code-reviewer) | PR and git-diff analyzer that inspects public GitHub PRs or raw diffs for OWASP risks, injection/auth flaws, and refactoring suggestions across configurable review personas. | `Python` `Gemini` `OpenAI` `Streamlit` |
+| [**search-chat**](https://github.com/27Aditi/search-chat) | Multilingual (including Hinglish) semantic search engine for WhatsApp/group-chat exports with sender attribution and temporal filtering. | `Python` `NLP` `Semantic Search` |
+
+### Applied ML & Security
+
+| Project | Engineering Highlights | Stack |
+|---|---|---|
+| [**netguard-nids**](https://github.com/27Aditi/netguard-nids) | Network Intrusion Detection System combining Random Forest, XGBoost, and LightGBM with Isolation Forest anomaly detection and Bayesian score fusion over 32 flow-level PCAP features. | `Scikit-learn` `XGBoost` `LightGBM` `NFStream` `Scapy` |
+| [**Phishing-URL-Detection**](https://github.com/27Aditi/Phishing-URL-Detection) | Real-time URL risk scanner implementing a 30-attribute UCI feature extraction pipeline with Gradient Boosting benchmarked against RF, Decision Tree, Logistic Regression, and MLP. | `Python` `Scikit-learn` `Gradient Boosting` `Flask` |
+| [**BharatLens**](https://github.com/27Aditi/BharatLens) | Macro-economic analytics dashboard combining PyTorch LSTM forecasting, FinBERT sentiment analysis on English & Hindi news, and an interactive What-If simulator. | `PyTorch` `HuggingFace` `FinBERT` `Streamlit` |
+
+<details>
+<summary>More repositories (full-stack, supply chain, analytics & audio)</summary>
+
+- [**construction-intelligence-platform**](https://github.com/27Aditi/construction-intelligence-platform) — Multimodal decision-support platform for site safety, concrete crack diagnosis, WBS scheduling, and valuation (`FastAPI`, `React 19`, `Vite`, `TailwindCSS`).
+- [**trade-route-intelligence-platform**](https://github.com/27Aditi/trade-route-intelligence-platform) — Supply chain risk intelligence with trade route mapping, graph-based disruption simulation, and sourcing recommendations (`Plotly Dash`, `NetworkX`).
+- [**clv-dashboard**](https://github.com/27Aditi/clv-dashboard) — Customer Lifetime Value segmentation and analytics pipeline backed by Parquet storage (`Python`, `Pandas`, `Plotly`, `Streamlit`).
+- [**animalese-speech-synthesizer**](https://github.com/27Aditi/animalese-speech-synthesizer) — Text-to-speech synthesizer generating Animal Crossing–style Animalese audio (`Python`).
+- [**Crime-Analysis-India**](https://github.com/27Aditi/Crime-Analysis-India) — Exploratory data analysis on temporal and regional crime distributions across India (`Python`, `Jupyter`).
+
+</details>
 
 ---
 
-## 🧩 LeetCode
+## Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | Python, C++, SQL |
+| **Backend & APIs** | FastAPI, Flask, SQLAlchemy, Pydantic, REST APIs, JWT Auth |
+| **Databases & Storage** | PostgreSQL, SQLite, Qdrant, Parquet |
+| **AI / ML & GenAI** | LangGraph, LangChain, PyTorch, Scikit-learn, XGBoost, LightGBM, HuggingFace Transformers, BM25 |
+| **Data & Visualization** | Pandas, NumPy, Plotly, Matplotlib, Seaborn, Streamlit |
+| **Testing, Systems & Cloud** | Pytest, FastAPI TestClient, Git, GitHub, Linux (Ubuntu), Bash, AWS Foundations |
+
+---
+
+## Problem Solving
 
 <div align="center">
 
@@ -72,8 +91,8 @@ I'm a CS undergrad at Medi-Caps University, Indore. I like building things that 
 
 ---
 
-## 📫 Let's Connect
+## Connect
 
-Open to internships and collaborations in backend engineering and AI/ML.
+Open to **Software Engineering**, **Backend**, and **AI/ML** internships and entry-level roles.
 
-📧 [aditi.bhatnagar7201@gmail.com](mailto:aditi.bhatnagar7201@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_ID)
+[LinkedIn](https://www.linkedin.com/in/aditi2701) · [LeetCode](https://leetcode.com/u/aditi277) · [aditi.bhatnagar7201@gmail.com](mailto:aditi.bhatnagar7201@gmail.com)
