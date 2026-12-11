@@ -97,4 +97,4 @@ Open to **Software Engineering**, **Backend**, and **AI/ML** internships and ent
 
 [LinkedIn](https://www.linkedin.com/in/aditi2701) · [LeetCode](https://leetcode.com/u/aditi277) · [aditi.bhatnagar7201@gmail.com](mailto:aditi.bhatnagar7201@gmail.com)
 
-<!-- sync: 2026-12-08 -->
+<!-- sync: 2026-12-11 -->
